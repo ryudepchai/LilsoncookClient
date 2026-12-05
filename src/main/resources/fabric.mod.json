@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "ryucacclient",
+  "version": "${version}",
+  "name": "lilsoncook-ksmp client",
+  "description": "lilsoncook-ksmp client: local HUD readouts with a scrollable category ClickGUI.",
+  "authors": ["Ryucac"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.ryucac.client.RyucacClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
